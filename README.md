@@ -1,5 +1,9 @@
 # Capistrano - Telegram Notification
 
+> [!WARNING]
+> **This gem is deprecated and no longer maintained.** It will not receive updates or fixes.
+> You can call the [Telegram Bot API](https://core.telegram.org/bots/api#sendmessage) directly from a Capistrano task instead.
+
 Send notifications to Telegram about Capistrano deployments.
 
 ## Installation
